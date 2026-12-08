@@ -1,4 +1,4 @@
 def addition(a,b):
-    return a+b - 1
+    return a+b 
 def soustraction(a,b):
-    return a-b/2
+    return a-b
